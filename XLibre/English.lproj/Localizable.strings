@@ -73,3 +73,14 @@
 /* XLServer.m:332 */
 "The X server didn't say which display it took." = "The X server didn't say which display it took.";
 
+/* xcb/XCBWindow.m */
+"Force Quit Application" = "Force Quit Application";
+
+/* xcb/XCBWindow.m */
+"The window \"%@\" has not closed.\nDo you want to force quit the application?" = "The window \"%@\" has not closed.\nDo you want to force quit the application?";
+
+/* xcb/XCBWindow.m */
+"Force Quit" = "Force Quit";
+
+/* xcb/XCBWindow.m */
+"Wait" = "Wait";

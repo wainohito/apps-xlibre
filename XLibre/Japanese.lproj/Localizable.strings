@@ -73,3 +73,14 @@
 /* XLServer.m:332 */
 "The X server didn't say which display it took." = "X サーバが使用するディスプレイ番号を返しませんでした。";
 
+/* xcb/XCBWindow.m */
+"Force Quit Application" = "アプリケーションを強制終了";
+
+/* xcb/XCBWindow.m */
+"The window \"%@\" has not closed.\nDo you want to force quit the application?" = "ウインドウ「%@」が閉じません。\nアプリケーションを強制終了しますか?";
+
+/* xcb/XCBWindow.m */
+"Force Quit" = "強制終了";
+
+/* xcb/XCBWindow.m */
+"Wait" = "待つ";
